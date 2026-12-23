@@ -1,0 +1,55 @@
+:root {
+  --bg: #eef3ee;
+  --ink: #14261c;
+  --card: #fff;
+  --spine: #1f6b4a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101c16;
+    --ink: #e6f0e9;
+    --card: #1a2b22;
+    --spine: #5fbf92;
+  }
+}
+
+body {
+  margin: 0 auto;
+  max-width: 34rem;
+  padding: 1.2rem;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.5 Georgia, serif;
+}
+
+input, select, button {
+  box-sizing: border-box;
+  width: 100%;
+  padding: .8rem;
+  margin: .3rem 0;
+  font: inherit;
+  border: 1px solid var(--spine);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--ink);
+}
+
+li {
+  background: var(--card);
+  border-left: 8px solid var(--spine);
+  padding: .6rem;
+  margin: .4rem 0;
+  overflow-wrap: anywhere;
+}
+
+ol {
+  padding: 0;
+  list-style-position: inside;
+}
+
+li button {
+  width: auto;
+  padding: .2rem .6rem;
+  margin-left: .5rem;
+}
